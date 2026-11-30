@@ -1,0 +1,29 @@
+# Villa Vaho
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+AddDefaultCharset utf-8
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+# always use www
+RewriteCond %{HTTP_HOST} ^villavaho\.com$ [NC]
+RewriteRule ^(.*)$ https://www.villavaho.com/$1 [R=301,L]
+# old WordPress addresses go to the new home page
+RewriteRule ^index\.html$ / [R=301,L]
+RewriteRule ^(home-2|26131-2|feed|comments|wp-json|author|category|tag)(/.*)?$ / [R=301,L]
+RewriteRule ^(wp-login\.php|xmlrpc\.php)$ / [R=301,L]
+</IfModule>
+
+<IfModule mod_expires.c>
+ExpiresActive On
+ExpiresByType image/jpeg "access plus 1 month"
+ExpiresByType image/png "access plus 1 month"
+ExpiresByType image/svg+xml "access plus 1 month"
+ExpiresByType font/woff2 "access plus 1 year"
+ExpiresByType text/css "access plus 1 week"
+ExpiresByType text/html "access plus 0 seconds"
+</IfModule>
+
+<IfModule mod_deflate.c>
+AddOutputFilterByType DEFLATE text/html text/css application/javascript image/svg+xml application/xml
+</IfModule>

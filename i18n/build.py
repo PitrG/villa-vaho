@@ -57,6 +57,29 @@ def translate(src, lang):
     return out
 
 
+BASE = 'https://www.villavaho.com/'
+LOCALE = {'en': 'en_GB', 'de': 'de_DE', 'it': 'it_IT', 'hr': 'hr_HR'}
+
+
+def seo(out, src_name, dst, lang):
+    """Language-specific canonical URL, Open Graph locale and structured data."""
+    if src_name == 'privacy.html':
+        return out.replace(f'href="{BASE}privacy.html"', f'href="{BASE}{dst}"', 1)
+    url = BASE + dst
+    out = out.replace(f'<link rel="canonical" href="{BASE}">', f'<link rel="canonical" href="{url}">', 1)
+    out = out.replace(f'<meta property="og:url" content="{BASE}">', f'<meta property="og:url" content="{url}">', 1)
+    out = out.replace('<meta property="og:locale" content="en_GB">', f'<meta property="og:locale" content="{LOCALE[lang]}">', 1)
+    out = out.replace(f'<meta property="og:locale:alternate" content="{LOCALE[lang]}">', '<meta property="og:locale:alternate" content="en_GB">', 1)
+
+    def ld(m):
+        data = json.loads(m.group(1))
+        data['description'] = T[lang].get(data['description'], data['description'])
+        data['url'] = url
+        data['inLanguage'] = lang
+        return '<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False) + '</script>'
+    return re.sub(r'<script type="application/ld\+json">(.*?)</script>', ld, out, count=1, flags=re.S)
+
+
 KEEP = {'Villa Vaho', 'Novi Vinodolski', 'Lana Haynes Hodžić', 'Adriagate', 'Booking.com', 'Airbnb',
         'OpenStreetMap', 'azop.hr', '30 min', 'info@villavaho.com', 'info@adriagate.com'}
 
@@ -81,6 +104,7 @@ for src_name, targets in PAGES.items():
         out = out.replace(' >EN</a>', '>EN</a>')
         if lang == 'it':
             out = out.replace("Una villa affacciata sull' <em>", "Una villa affacciata sull'<em>")
+        out = seo(out, src_name, dst, lang)
         open(dst, 'w', encoding='utf-8').write(out)
         print('wrote', dst)
 
