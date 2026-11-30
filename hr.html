@@ -394,14 +394,14 @@ footer button:hover{color:#fff}
 <section class="loc" id="location"><div class="in">
   <div class="txt">
     <h2>Kako doći</h2>
-    <p class="lead">Mala, dobro opskrbljena trgovina udaljena je 10 minuta hoda. U gradu su 4 supermarketa, velika drogerija, 2 benzinske postaje, ljekarna, 2 banke, nekoliko bankomata, autobusni kolodvor, mjenjačnice, mala tržnica i razne manje trgovine, mnoge s opremom za plažu.</p>
+    <p class="lead">Mala, dobro opskrbljena trgovina udaljena je 10 minuta hoda. U gradu su 4 supermarketa, velika drogerija, 2 benzinske postaje, 2 punionice za električne automobile, ljekarna, 2 banke, nekoliko bankomata, autobusni kolodvor, mjenjačnice, mala tržnica i razne manje trgovine, mnoge s opremom za plažu.</p>
     <div class="dist">
       <div><b>50 m</b><span>Najbliža plaža</span></div><div><b>30 min</b><span>Pješice do centra</span></div>
       <div><b>30 km</b><span>Zračna luka Rijeka</span></div><div><b>50 km</b><span>Grad Rijeka</span></div>
     </div>
     <div><a class="btn dark" href="https://www.google.com/maps/search/?api=1&amp;query=Goranska+ulica+21%2C+51250+Novi+Vinodolski%2C+Croatia" target="_blank" rel="noopener">Pogledajte na Google Maps</a></div>
   </div>
-  <div class="locph t" data-i="villaroute2-hr"><img src="img/th/villaroute2-hr.jpg" alt="Karta s putem od glavne ceste E65 do Ville Vaho"></div>
+  <div class="locph t" data-i="villaroute3-hr"><img src="img/th/villaroute3-hr.jpg" alt="Karta s putem od glavne ceste E65 do Ville Vaho"></div>
 </div></section>
 
 <section class="faq" id="faq"><div class="wrap">
@@ -410,7 +410,7 @@ footer button:hover{color:#fff}
     <details open><summary>Koliko dugo možemo ostati?</summary><p>U sezoni možete ostati koliko želite, ali bez popusta. U proljeće i jesen cijena je po dogovoru za boravak dulji od dva tjedna.</p></details>
     <details><summary>Koliki je minimalni boravak?</summary><p>Minimalni boravak je 6 dana.</p></details>
     <details><summary>Koliko osoba prima kuća?</summary><p>Kuća prima do 10 osoba. Njih 8 spava u zasebnim sobama, a 2, obično djeca, na kaučima na razvlačenje u otvorenom dnevnom boravku.</p></details>
-    <details><summary>Koliko košta najam cijele kuće?</summary><p>Cijena ovisi o sezoni i iznosi od 250 do 350 eura za cijelu kuću. Javite nam željene datume i poslat ćemo vam točnu cijenu.</p></details>
+    <details><summary>Koliko košta najam cijele kuće?</summary><p>Cijena ovisi o sezoni i iznosi od 250 do 350 eura na dan za cijelu kuću. Javite nam željene datume i poslat ćemo vam točnu cijenu.</p></details>
     <details><summary>Ima li parkinga?</summary><p>Ispred kuće, na ulici, besplatan je parking za 3 automobila.</p></details>
     <details><summary>Možemo li dovesti ljubimce?</summary><p>Psi su dobrodošli, uz doplatu od 5 eura po psu.</p></details>
     <details><summary>Kako rezervirati?</summary><p>Možete rezervirati preko <a href="https://www.booking.com/hotel/hr/vaho-holiday-home.html" target="_blank" rel="noopener" style="text-decoration:underline">Booking.com</a> ili <a href="https://www.airbnb.com/rooms/2925426" target="_blank" rel="noopener" style="text-decoration:underline">Airbnb</a>, ili nam se javiti izravno telefonom ili e-mailom.</p></details>
@@ -435,7 +435,7 @@ footer button:hover{color:#fff}
 <div class="lb" id="lb"><div class="bar"><span id="lbc"></span><button class="x" id="lbx" aria-label="Zatvori">✕</button></div><div class="stage"><button class="nav prev" id="lbp" aria-label="Prethodna">←</button><img id="lbi" alt=""><button class="nav next" id="lbn" aria-label="Sljedeća">→</button></div></div>
 
 <script>
-const groups=[["Gornji apartman",["23","28","26","19","31","18","12","16","3","33","35","2","6","8","50","51","11","39"]],["Spavaće sobe",["37","twin","oldtwin","43","45","38","77","78"]],["Donji apartman",["70","71","74","91","93","83","81","86","95","97","101","100"]],["Vrt",["57","56","62","63","67","49","58","59","65","68"]],["Krovna terasa",["105","106","107","109","115","117","119","103","112","143"]],["Iz zraka",["136","140","120","132","130","121","137","129","124","126","138"]],["Parking, plaža i grad",["oldparking","beach3","town","villaroute2-hr"]]];
+const groups=[["Gornji apartman",["23","28","26","19","31","18","12","16","3","33","35","2","6","8","50","51","11","39"]],["Spavaće sobe",["37","twin","oldtwin","43","45","38","77","78"]],["Donji apartman",["70","71","74","91","93","83","81","86","95","97","101","100"]],["Vrt",["57","56","62","63","67","49","58","59","65","68"]],["Krovna terasa",["105","106","107","109","115","117","119","103","112","143"]],["Iz zraka",["136","140","120","132","130","121","137","129","124","126","138"]],["Parking, plaža i grad",["oldparking","beach3","town","villaroute3-hr"]]];
 const all=groups.flatMap(g=>g[1]);let cur=0;
 const $=id=>document.getElementById(id);
 const lb=$('lb'),lbi=$('lbi'),lbc=$('lbc');
@@ -445,7 +445,7 @@ document.querySelectorAll('.t[data-i]').forEach(t=>{t.tabIndex=0;t.setAttribute(
 $('lbx').onclick=()=>lb.classList.remove('on');
 $('lbp').onclick=()=>show(cur-1);$('lbn').onclick=()=>show(cur+1);
 const ag=$('allg'),agi=$('allgIn');
-const AR={"oldparking":1.554,"23":1.498,"28":1.498,"26":1.498,"19":1.498,"31":1.498,"18":1.498,"12":1.498,"16":0.668,"3":1.498,"33":1.498,"35":0.668,"2":0.668,"6":0.668,"8":1.498,"50":0.668,"51":0.668,"11":0.668,"39":0.668,"37":1.498,"twin":1.498,"oldtwin":1.493,"43":0.668,"45":0.668,"38":1.498,"77":1.498,"78":1.498,"70":1.498,"71":1.498,"74":1.498,"91":1.498,"93":1.498,"83":1.498,"81":1.498,"86":0.668,"95":0.668,"97":1.498,"101":1.498,"100":0.668,"57":1.498,"56":1.498,"62":1.498,"63":1.498,"67":1.498,"49":1.498,"58":1.498,"59":1.498,"65":0.668,"68":1.498,"105":1.498,"106":1.498,"107":1.498,"109":1.498,"115":1.498,"117":1.498,"119":1.498,"103":1.498,"112":1.498,"143":1.779,"136":1.779,"140":1.779,"120":1.779,"132":1.779,"130":1.779,"121":1.779,"137":1.779,"129":1.779,"124":0.562,"126":0.562,"138":0.562,"beach3":1.782,"town":1.782,"villaroute2-hr":1.273};
+const AR={"oldparking":1.554,"23":1.498,"28":1.498,"26":1.498,"19":1.498,"31":1.498,"18":1.498,"12":1.498,"16":0.668,"3":1.498,"33":1.498,"35":0.668,"2":0.668,"6":0.668,"8":1.498,"50":0.668,"51":0.668,"11":0.668,"39":0.668,"37":1.498,"twin":1.498,"oldtwin":1.493,"43":0.668,"45":0.668,"38":1.498,"77":1.498,"78":1.498,"70":1.498,"71":1.498,"74":1.498,"91":1.498,"93":1.498,"83":1.498,"81":1.498,"86":0.668,"95":0.668,"97":1.498,"101":1.498,"100":0.668,"57":1.498,"56":1.498,"62":1.498,"63":1.498,"67":1.498,"49":1.498,"58":1.498,"59":1.498,"65":0.668,"68":1.498,"105":1.498,"106":1.498,"107":1.498,"109":1.498,"115":1.498,"117":1.498,"119":1.498,"103":1.498,"112":1.498,"143":1.779,"136":1.779,"140":1.779,"120":1.779,"132":1.779,"130":1.779,"121":1.779,"137":1.779,"129":1.779,"124":0.562,"126":0.562,"138":0.562,"beach3":1.782,"town":1.782,"villaroute3-hr":1.273};
 agi.innerHTML=groups.map(g=>'<h4>'+g[0]+'</h4><div class="g">'+g[1].map(n=>'<img loading="lazy" src="img/th/'+n+'.jpg" data-n="'+n+'" alt="" tabindex="0">').join('')+'</div>').join('')+'<div style="height:60px"></div>';
 function justify(){agi.querySelectorAll('.g').forEach(box=>{
   const cs=getComputedStyle(box),W=box.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight)-1,gap=parseFloat(cs.columnGap)||8,H=W<700?170:260;

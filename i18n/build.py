@@ -72,8 +72,8 @@ for src_name, targets in PAGES.items():
             out = re.sub(r'class="back" href="index.html"', f'class="back" href="{lang}.html"', out)
             out = out.replace('<a href="privacy-' + lang + '.html" class="on">EN</a>', '<a href="privacy.html">EN</a>')
         else:
-            out = out.replace('img/th/villaroute2.jpg', f'img/th/villaroute2-{lang}.jpg')
-            out = out.replace('"villaroute2"', f'"villaroute2-{lang}"')
+            out = out.replace('img/th/villaroute3.jpg', f'img/th/villaroute3-{lang}.jpg')
+            out = out.replace('"villaroute3"', f'"villaroute3-{lang}"')
         # language switcher state
         out = re.sub(r'(<a href="[^"]*" (?:hreflang="en" lang="en" )?)class="on">EN</a>', r'\1>EN</a>', out)
         out = out.replace('>EN</a>', '>EN</a>')

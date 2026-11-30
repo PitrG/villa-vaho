@@ -121,7 +121,6 @@
 "At the table": "Kulinarisches",
 "Local cuisine is rich and varied. Restaurants are numerous, offering predominantly traditional continental and Mediterranean food such as grilled meat or fish. Italian cuisine is easy to find, and a few hunters' lodges offer wild meat and game.": "Die lokale Küche ist reichhaltig und vielfältig. Es gibt zahlreiche Restaurants mit vorwiegend traditioneller kontinentaler und mediterraner Küche wie gegrilltem Fleisch oder Fisch. Italienische Küche ist leicht zu finden, und einige Jägerhütten bieten Wildgerichte an.",
 "Getting here": "Anreise",
-"There is a small, well-stocked local shop a 10-minute walk away. The town has 4 supermarkets, a large drugstore, 2 petrol stations, a pharmacy, 2 banks, several ATMs, a bus station, exchange offices, a small food market and various smaller shops, many selling beach equipment.": "Ein kleiner, gut sortierter Laden ist 10 Gehminuten entfernt. In der Stadt gibt es 4 Supermärkte, eine große Drogerie, 2 Tankstellen, eine Apotheke, 2 Banken, mehrere Geldautomaten, einen Busbahnhof, Wechselstuben, einen kleinen Lebensmittelmarkt und verschiedene kleinere Geschäfte, viele davon mit Strandartikeln.",
 "Nearest beach": "Nächster Strand",
 "Walk to the town centre": "Zu Fuß ins Zentrum",
 "Rijeka Airport": "Flughafen Rijeka",
@@ -136,7 +135,6 @@
 "How many does the house sleep?": "Wie viele Personen finden im Haus Platz?",
 "The house can accommodate up to 10 people. 8 people sleep in separate rooms, while 2, usually children, sleep on the sofa beds in the open living room.": "Das Haus bietet Platz für bis zu 10 Personen. 8 Personen schlafen in eigenen Zimmern, 2 weitere, meist Kinder, auf den Schlafsofas im offenen Wohnraum.",
 "How much is it to rent the whole house?": "Was kostet das ganze Haus?",
-"Prices vary according to the season, from 250 to 350 euros for the whole house. Please contact us with the dates requested to get the exact price.": "Die Preise richten sich nach der Saison und liegen zwischen 250 und 350 Euro für das ganze Haus. Bitte nennen Sie uns Ihre Wunschtermine, dann teilen wir Ihnen den genauen Preis mit.",
 "Is there car parking?": "Gibt es Parkplätze?",
 "There is free car parking for 3 cars on the street in front of the house.": "Vor dem Haus gibt es kostenlose Parkplätze für 3 Autos an der Straße.",
 "Can we bring our pets?": "Dürfen wir Haustiere mitbringen?",
@@ -188,7 +186,9 @@
 "Your rights": "Ihre Rechte",
 "Under the GDPR you have the right to access, correct or delete your personal data, to restrict or object to its processing, and to data portability. To use these rights, contact us at": "Nach der DSGVO haben Sie das Recht auf Auskunft, Berichtigung oder Löschung Ihrer personenbezogenen Daten, auf Einschränkung der Verarbeitung oder Widerspruch dagegen sowie auf Datenübertragbarkeit. Um diese Rechte auszuüben, kontaktieren Sie uns unter",
 "You can also lodge a complaint with the Croatian data protection authority: Agencija za zaštitu osobnih podataka (AZOP), Selska cesta 136, 10000 Zagreb,": "Sie können sich außerdem bei der kroatischen Datenschutzbehörde beschweren: Agencija za zaštitu osobnih podataka (AZOP), Selska cesta 136, 10000 Zagreb,",
-"Language": "Sprache"
+"Language": "Sprache",
+"Prices vary according to the season, from 250 to 350 euros per day for the whole house. Please contact us with the dates requested to get the exact price.": "Die Preise richten sich nach der Saison und liegen zwischen 250 und 350 Euro pro Tag für das ganze Haus. Bitte nennen Sie uns Ihre Wunschtermine, dann teilen wir Ihnen den genauen Preis mit.",
+"There is a small, well-stocked local shop a 10-minute walk away. The town has 4 supermarkets, a large drugstore, 2 petrol stations, 2 electric car chargers, a pharmacy, 2 banks, several ATMs, a bus station, exchange offices, a small food market and various smaller shops, many selling beach equipment.": "Ein kleiner, gut sortierter Laden ist 10 Gehminuten entfernt. In der Stadt gibt es 4 Supermärkte, eine große Drogerie, 2 Tankstellen, 2 Ladestationen für Elektroautos, eine Apotheke, 2 Banken, mehrere Geldautomaten, einen Busbahnhof, Wechselstuben, einen kleinen Lebensmittelmarkt und verschiedene kleinere Geschäfte, viele davon mit Strandartikeln."
 },
 "it": {
 "Villa Vaho · Novi Vinodolski, Croatia": "Villa Vaho · Novi Vinodolski, Croazia",
@@ -205,7 +205,7 @@
 "Novi Vinodolski · Croatia": "Novi Vinodolski · Croazia",
 "A villa overlooking the": "Una villa affacciata sull'",
 "Adriatic": "Adriatico",
-"Villa Vaho is on the northern edge of the small town of Novi Vinodolski. It is a 5-minute walk from the beach and has a commanding view of the Adriatic and the island of Krk.": "Villa Vaho si trova all'estremità settentrionale della cittadina di Novi Vinodolski. La spiaggia è a 5 minuti a piedi e dalla casa si gode un'ampia vista sull'Adriatico e sull'isola di Krk.",
+"Villa Vaho is on the northern edge of the small town of Novi Vinodolski. It is a 5-minute walk from the beach and has a commanding view of the Adriatic and the island of Krk.": "Villa Vaho si trova all'estremità settentrionale della cittadina di Novi Vinodolski. La spiaggia è a 5 minuti a piedi e dalla casa si può godere un'ampia vista sull'Adriatico e sull'isola di Krk.",
 "Explore the house": "Scopri la casa",
 "The Kvarner bay and the island of Krk seen from above Villa Vaho": "Il golfo del Quarnero e l'isola di Krk visti dall'alto di Villa Vaho",
 "A modern Mediterranean house": "Una moderna casa mediterranea",
@@ -257,7 +257,7 @@
 "A commanding view of the Adriatic and the island of Krk.": "Un'ampia vista sull'Adriatico e sull'isola di Krk.",
 "Good to know": "Da sapere",
 "Local beach": "Spiaggia vicina",
-"The nearest beach is 50 metres down the hill, or 5 minutes away. There are various beaches along the 6 km coastline. Mostly they are rocky, pebbled or man-made. One beach in town is sandy.": "La spiaggia più vicina è 50 metri più in basso, a circa 5 minuti. Lungo i 6 km di costa ci sono varie spiagge, per lo più rocciose, di ciottoli o attrezzate. Una spiaggia in città è sabbiosa.",
+"The nearest beach is 50 metres down the hill, or 5 minutes away. There are various beaches along the 6 km coastline. Mostly they are rocky, pebbled or man-made. One beach in town is sandy.": "La spiaggia più vicina è 50 metri più in basso, a circa 5 minuti. Lungo i 6 km di costa ci sono varie spiagge, per lo più rocciose, di ciottoli o attrezzate. In città c'è una spiaggia di sabbia.",
 "Centrally located": "Posizione centrale",
 "The house is situated 2 km before the west entrance to the town, or a 30-minute walk along the seashore. It is easily accessible from the main road E65, approximately 500 m from the turn-off.": "La casa si trova 2 km prima dell'ingresso ovest della città, a 30 minuti a piedi lungo il mare. È facilmente raggiungibile dalla strada principale E65, a circa 500 m dallo svincolo.",
 "Accommodation": "Alloggio",
@@ -312,7 +312,6 @@
 "At the table": "A tavola",
 "Local cuisine is rich and varied. Restaurants are numerous, offering predominantly traditional continental and Mediterranean food such as grilled meat or fish. Italian cuisine is easy to find, and a few hunters' lodges offer wild meat and game.": "La cucina locale è ricca e varia. I ristoranti sono numerosi e offrono soprattutto piatti tradizionali continentali e mediterranei, come carne o pesce alla griglia. La cucina italiana è facile da trovare e alcuni rifugi di caccia propongono selvaggina.",
 "Getting here": "Come arrivare",
-"There is a small, well-stocked local shop a 10-minute walk away. The town has 4 supermarkets, a large drugstore, 2 petrol stations, a pharmacy, 2 banks, several ATMs, a bus station, exchange offices, a small food market and various smaller shops, many selling beach equipment.": "Un piccolo negozio ben fornito si trova a 10 minuti a piedi. In città ci sono 4 supermercati, una grande drogheria, 2 distributori di benzina, una farmacia, 2 banche, diversi bancomat, una stazione degli autobus, uffici di cambio, un piccolo mercato e vari negozi, molti dei quali vendono articoli da spiaggia.",
 "Nearest beach": "Spiaggia più vicina",
 "Walk to the town centre": "A piedi fino al centro",
 "Rijeka Airport": "Aeroporto di Fiume",
@@ -327,7 +326,6 @@
 "How many does the house sleep?": "Quante persone può ospitare la casa?",
 "The house can accommodate up to 10 people. 8 people sleep in separate rooms, while 2, usually children, sleep on the sofa beds in the open living room.": "La casa può ospitare fino a 10 persone. 8 dormono in camere separate, mentre 2, di solito bambini, dormono sui divani letto del soggiorno open space.",
 "How much is it to rent the whole house?": "Quanto costa affittare tutta la casa?",
-"Prices vary according to the season, from 250 to 350 euros for the whole house. Please contact us with the dates requested to get the exact price.": "I prezzi variano in base alla stagione, da 250 a 350 euro per tutta la casa. Contattateci indicando le date desiderate per conoscere il prezzo esatto.",
 "Is there car parking?": "C'è un parcheggio?",
 "There is free car parking for 3 cars on the street in front of the house.": "Davanti alla casa, sulla strada, c'è parcheggio gratuito per 3 auto.",
 "Can we bring our pets?": "Possiamo portare i nostri animali?",
@@ -379,7 +377,9 @@
 "Your rights": "I vostri diritti",
 "Under the GDPR you have the right to access, correct or delete your personal data, to restrict or object to its processing, and to data portability. To use these rights, contact us at": "In base al GDPR avete il diritto di accedere ai vostri dati personali, rettificarli o cancellarli, di limitarne il trattamento o opporvi, e alla portabilità dei dati. Per esercitare questi diritti scriveteci a",
 "You can also lodge a complaint with the Croatian data protection authority: Agencija za zaštitu osobnih podataka (AZOP), Selska cesta 136, 10000 Zagreb,": "Potete inoltre presentare reclamo all'autorità croata per la protezione dei dati: Agencija za zaštitu osobnih podataka (AZOP), Selska cesta 136, 10000 Zagabria,",
-"Language": "Lingua"
+"Language": "Lingua",
+"Prices vary according to the season, from 250 to 350 euros per day for the whole house. Please contact us with the dates requested to get the exact price.": "I prezzi variano in base alla stagione, da 250 a 350 euro al giorno per tutta la casa. Contattateci indicando le date desiderate per conoscere il prezzo esatto.",
+"There is a small, well-stocked local shop a 10-minute walk away. The town has 4 supermarkets, a large drugstore, 2 petrol stations, 2 electric car chargers, a pharmacy, 2 banks, several ATMs, a bus station, exchange offices, a small food market and various smaller shops, many selling beach equipment.": "Un piccolo negozio ben fornito si trova a 10 minuti a piedi. In città ci sono 4 supermercati, una grande drogheria, 2 distributori di benzina, 2 colonnine di ricarica per auto elettriche, una farmacia, 2 banche, diversi bancomat, una stazione degli autobus, uffici di cambio, un piccolo mercato e vari negozi, molti dei quali vendono articoli da spiaggia."
 },
 "hr": {
 "Villa Vaho · Novi Vinodolski, Croatia": "Villa Vaho · Novi Vinodolski, Hrvatska",
@@ -503,7 +503,6 @@
 "At the table": "Za stolom",
 "Local cuisine is rich and varied. Restaurants are numerous, offering predominantly traditional continental and Mediterranean food such as grilled meat or fish. Italian cuisine is easy to find, and a few hunters' lodges offer wild meat and game.": "Lokalna kuhinja bogata je i raznolika. Restorana je mnogo, a nude većinom tradicionalna kontinentalna i mediteranska jela poput mesa ili ribe s roštilja. Lako je naći i talijansku kuhinju, a nekoliko lovačkih domova nudi divljač.",
 "Getting here": "Kako doći",
-"There is a small, well-stocked local shop a 10-minute walk away. The town has 4 supermarkets, a large drugstore, 2 petrol stations, a pharmacy, 2 banks, several ATMs, a bus station, exchange offices, a small food market and various smaller shops, many selling beach equipment.": "Mala, dobro opskrbljena trgovina udaljena je 10 minuta hoda. U gradu su 4 supermarketa, velika drogerija, 2 benzinske postaje, ljekarna, 2 banke, nekoliko bankomata, autobusni kolodvor, mjenjačnice, mala tržnica i razne manje trgovine, mnoge s opremom za plažu.",
 "Nearest beach": "Najbliža plaža",
 "Walk to the town centre": "Pješice do centra",
 "Rijeka Airport": "Zračna luka Rijeka",
@@ -518,7 +517,6 @@
 "How many does the house sleep?": "Koliko osoba prima kuća?",
 "The house can accommodate up to 10 people. 8 people sleep in separate rooms, while 2, usually children, sleep on the sofa beds in the open living room.": "Kuća prima do 10 osoba. Njih 8 spava u zasebnim sobama, a 2, obično djeca, na kaučima na razvlačenje u otvorenom dnevnom boravku.",
 "How much is it to rent the whole house?": "Koliko košta najam cijele kuće?",
-"Prices vary according to the season, from 250 to 350 euros for the whole house. Please contact us with the dates requested to get the exact price.": "Cijena ovisi o sezoni i iznosi od 250 do 350 eura za cijelu kuću. Javite nam željene datume i poslat ćemo vam točnu cijenu.",
 "Is there car parking?": "Ima li parkinga?",
 "There is free car parking for 3 cars on the street in front of the house.": "Ispred kuće, na ulici, besplatan je parking za 3 automobila.",
 "Can we bring our pets?": "Možemo li dovesti ljubimce?",
@@ -570,6 +568,8 @@
 "Your rights": "Vaša prava",
 "Under the GDPR you have the right to access, correct or delete your personal data, to restrict or object to its processing, and to data portability. To use these rights, contact us at": "Prema GDPR-u imate pravo na pristup, ispravak ili brisanje svojih osobnih podataka, na ograničenje obrade ili prigovor na obradu te na prenosivost podataka. Za ostvarivanje tih prava javite nam se na",
 "You can also lodge a complaint with the Croatian data protection authority: Agencija za zaštitu osobnih podataka (AZOP), Selska cesta 136, 10000 Zagreb,": "Pritužbu možete podnijeti i Agenciji za zaštitu osobnih podataka (AZOP), Selska cesta 136, 10000 Zagreb,",
-"Language": "Jezik"
+"Language": "Jezik",
+"Prices vary according to the season, from 250 to 350 euros per day for the whole house. Please contact us with the dates requested to get the exact price.": "Cijena ovisi o sezoni i iznosi od 250 do 350 eura na dan za cijelu kuću. Javite nam željene datume i poslat ćemo vam točnu cijenu.",
+"There is a small, well-stocked local shop a 10-minute walk away. The town has 4 supermarkets, a large drugstore, 2 petrol stations, 2 electric car chargers, a pharmacy, 2 banks, several ATMs, a bus station, exchange offices, a small food market and various smaller shops, many selling beach equipment.": "Mala, dobro opskrbljena trgovina udaljena je 10 minuta hoda. U gradu su 4 supermarketa, velika drogerija, 2 benzinske postaje, 2 punionice za električne automobile, ljekarna, 2 banke, nekoliko bankomata, autobusni kolodvor, mjenjačnice, mala tržnica i razne manje trgovine, mnoge s opremom za plažu."
 }
 }
